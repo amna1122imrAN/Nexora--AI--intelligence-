@@ -1,0 +1,4 @@
+[admin]
+username = "nexora_admin"
+email = "your-admin-email@example.com"
+password = "ChangeThisToA_StrongUniquePassword123"
